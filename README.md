@@ -25,6 +25,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Text Chunking | Split text into ordered chunks under the requested size and overlap rules without dropping content. | https://www.tensortonic.com/problems/text-chunking |
 | Create Searchable Chunk Embeddings |  | https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
+| Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
 | Advance the Agent State |  | https://www.tensortonic.com/projects/react-agent/react-advance-state |
 | Authorize a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-authorize-tool |
 | Dispatch a Tool Call |  | https://www.tensortonic.com/projects/react-agent/react-dispatch-tool |
