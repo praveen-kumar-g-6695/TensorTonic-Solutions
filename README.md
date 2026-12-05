@@ -24,6 +24,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Precision and Recall at K | Compute precision@K and recall@K for recommendation systems by comparing ranked predictions with relevant items, with tests in the browser. | https://www.tensortonic.com/problems/precision-recall-at-k |
 | Text Chunking | Split text into ordered chunks under the requested size and overlap rules without dropping content. | https://www.tensortonic.com/problems/text-chunking |
 | Build Grounded Context |  | https://www.tensortonic.com/projects/rag-agent/rag-build-context |
+| Validate Citations Against Retrieved Evidence |  | https://www.tensortonic.com/projects/rag-agent/rag-cited-answer |
 | Create Searchable Chunk Embeddings |  | https://www.tensortonic.com/projects/rag-agent/rag-create-text-embedding |
 | Split Documents into Retrieval Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-load-documents |
 | Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
